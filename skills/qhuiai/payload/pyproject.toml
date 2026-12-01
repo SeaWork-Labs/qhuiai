@@ -1,0 +1,15 @@
+[project]
+name = "qinghui-ai-generation"
+version = "1.0.19"
+description = "清绘 AI 生成 WorkBuddy Skill"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
